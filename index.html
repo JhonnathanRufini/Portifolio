@@ -16,6 +16,11 @@
       property="og:description"
       content="Conheça os desafios operacionais, as soluções digitais e o impacto dos projetos de Jhonnathan Rufini Pereira."
     />
+    <meta property="og:image" content="https://jhonnathanrufini.github.io/Portifolio/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://jhonnathanrufini.github.io/Portifolio/og-image.png" />
     <title>Jhonnathan Rufini Pereira | Transformação Digital na Indústria</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,12 +28,17 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23162333'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EJP%3C/text%3E%3C/svg%3E" />
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Person","name":"Jhonnathan Rufini Pereira","jobTitle":"Engenharia e Transformação Digital","worksFor":{"@type":"Organization","name":"JDE Peet’s"},"sameAs":["https://www.linkedin.com/in/jhonnathan-rufini-pereira-0752b9209"]}
+    </script>
     <link rel="stylesheet" href="styles.css" />
     <script src="assets/projects/project-galleries.js" defer></script>
     <script src="script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
     <header class="site-header">
       <nav class="nav container" aria-label="Navegação principal">
         <a class="brand" href="#inicio" aria-label="Jhonnathan Rufini Pereira, início">
@@ -50,17 +60,28 @@
 
     <main id="conteudo">
       <section class="hero" id="inicio">
+        <div class="hero-bg" aria-hidden="true"><span class="blob blob--a"></span><span class="blob blob--b"></span></div>
         <div class="container hero-grid">
           <div class="hero-copy">
             <p class="eyebrow">ENGENHARIA · TECNOLOGIA · OPERAÇÃO</p>
             <h1>Jhonnathan<br /><span>Rufini Pereira</span></h1>
+            <p class="hero-typed" aria-label="Transformo processos manuais em soluções digitais">Transformo <span class="typed-text" id="typed-text" data-words='["processos manuais","planilhas impressas","e-mails dispersos","quadros físicos"]'>processos manuais</span><span class="typed-caret" aria-hidden="true"></span> em soluções digitais.</p>
             <p class="hero-role">Engenharia <span>·</span> Transformação Digital <span>·</span> Automação de Processos</p>
             <div class="hero-summary">
               <p>Atuo na interseção entre operação, engenharia e tecnologia, desenvolvendo soluções digitais que tornam informações mais acessíveis, reduzem atividades manuais e aumentam a eficiência dos processos.</p>
               <p>Ao longo da minha trajetória, transformei desafios reais da operação em plataformas, automações e sistemas digitais voltados para gestão documental, treinamentos, meio ambiente, permissões de trabalho e inovação.</p>
               <p>Mais do que desenvolver ferramentas, meu foco é entender processos, identificar oportunidades de melhoria e construir soluções que gerem valor para as pessoas e para a organização.</p>
             </div>
-            <a class="button button-primary" href="#projetos">Explore os estudos de caso <span aria-hidden="true">↓</span></a>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projetos">Explore os estudos de caso <span aria-hidden="true">↓</span></a>
+              <a class="button button-ghost" href="#contato">Entrar em contato <span aria-hidden="true">↗</span></a>
+            </div>
+            <dl class="hero-stats">
+              <div><dt>Estudos de caso</dt><dd><span data-count="5">5</span></dd></div>
+              <div><dt>Reconhecimentos corporativos</dt><dd><span data-count="2">2</span></dd></div>
+              <div><dt>Soluções com QR Code</dt><dd><span data-count="3">3</span></dd></div>
+              <div><dt>Na JDE Peet’s</dt><dd>desde 2025</dd></div>
+            </dl>
           </div>
           <aside class="hero-aside" aria-label="Foco profissional">
             <span class="aside-label">FOCO DE ATUAÇÃO</span>
@@ -71,6 +92,8 @@
           </aside>
         </div>
       </section>
+
+      <div class="ticker" aria-hidden="true"><div class="ticker__track"><span>Power Automate</span><span>Make.com</span><span>Microsoft Teams</span><span>Microsoft Forms</span><span>SharePoint</span><span>Power Query</span><span>Power BI</span><span>Excel</span><span>Google Drive</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>GitHub Actions</span><span>Vercel</span><span>QR Codes</span><span>Power Automate</span><span>Make.com</span><span>Microsoft Teams</span><span>Microsoft Forms</span><span>SharePoint</span><span>Power Query</span><span>Power BI</span><span>Excel</span><span>Google Drive</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>GitHub Actions</span><span>Vercel</span><span>QR Codes</span></div></div>
 
       <section class="recognition-section" id="reconhecimentos" aria-labelledby="recognition-title">
         <div class="container recognition-inner">
@@ -98,11 +121,19 @@
             <p class="section-intro">Histórias de processos operacionais redesenhados: o que dificultava o trabalho, como a solução foi construída e o que mudou para as pessoas que a utilizam. Selecione um projeto para abrir o estudo completo; apenas um projeto permanece aberto por vez.</p>
           </header>
 
+          <div class="case-filters" role="group" aria-label="Filtrar projetos por tema">
+            <button class="chip is-active" type="button" data-filter="todos" aria-pressed="true">Todos <span class="chip-count"></span></button>
+            <button class="chip" type="button" data-filter="documental" aria-pressed="false">Gestão documental</button>
+            <button class="chip" type="button" data-filter="she" aria-pressed="false">SHE</button>
+            <button class="chip" type="button" data-filter="ambiental" aria-pressed="false">Ambiental</button>
+            <button class="chip" type="button" data-filter="inovacao" aria-pressed="false">Inovação</button>
+          </div>
+          <p class="filter-status" id="filter-status" role="status" aria-live="polite"></p>
           <div class="case-list" role="group" aria-label="Estudos de caso">
-            <details class="case-study case-study--orion" id="orion" name="project-cases">
+            <details class="case-study case-study--orion" id="orion" name="project-cases" data-categories="documental">
               <summary class="case-trigger">
                 <span class="case-trigger__icon" aria-hidden="true">🏆</span>
-                <span class="case-trigger__copy"><span class="case-trigger__category">GESTÃO DOCUMENTAL</span><strong>Projeto ORION</strong><small>Transformou um processo baseado em e-mails em um fluxo digital centralizado, rastreável e preparado para auditorias.</small><span class="case-trigger__benefit">Benefício · governança, recuperação de evidências e menos retrabalho.</span><span class="case-trigger__award">🏆 VENCEDOR · principal programa de inovação para estagiários</span></span>
+                <span class="case-trigger__copy"><span class="case-trigger__category">GESTÃO DOCUMENTAL</span><strong>Projeto ORION</strong><small>Transformou um processo baseado em e-mails em um fluxo digital centralizado, rastreável e preparado para auditorias.</small><span class="case-trigger__shift"><span>E-mails dispersos</span><i aria-hidden="true">→</i><b>Fluxo digital rastreável</b></span><span class="case-trigger__benefit">Benefício · governança, recuperação de evidências e menos retrabalho.</span><span class="case-trigger__award">🏆 VENCEDOR · principal programa de inovação para estagiários</span></span>
                 <img class="case-trigger__image" src="assets/projects/orion/Captura%20de%20tela%202026-10-16%20235203.png" alt="Tela do projeto ORION" loading="lazy" decoding="async">
                 <span class="case-trigger__chevron" aria-hidden="true">⌄</span>
               </summary>
@@ -123,13 +154,14 @@
                 <section class="case-section case-section--highlight"><h4>8. Benefícios Gerados</h4><ul><li>Centraliza e organiza documentos de prestadores, reduzindo a procura manual em e-mails.</li><li>Padroniza o recebimento de novos cadastros e atualizações documentais.</li><li>Consolida o histórico e melhora a rastreabilidade de solicitações e aprovações.</li><li>Reduz retrabalho associado a arquivos duplicados e versões dispersas.</li><li>Facilita a recuperação de evidências e a organização para auditorias futuras.</li><li>Automatiza notificações e dá mais visibilidade ao acompanhamento pelo Microsoft Teams.</li></ul></section>
                 <section class="case-section case-gallery-section"><h4>9. Galeria de Imagens</h4><div class="case-gallery" data-gallery="orion" data-title="ORION" data-description="Gestão documental de prestadores, centralização de arquivos e rastreabilidade do processo."><noscript><div class="gallery-placeholder"><span>ORION</span><small>Ative o JavaScript para carregar a galeria do projeto.</small></div></noscript></div></section>
               </div>
+              <a class="case-next" href="#shecard"><span>Próximo projeto</span><strong>SHECard <i aria-hidden="true">→</i></strong></a>
               </div></div>
             </details>
 
-            <details class="case-study case-study--featured" id="shecard" name="project-cases">
+            <details class="case-study case-study--featured" id="shecard" name="project-cases" data-categories="she">
               <summary class="case-trigger">
                 <span class="case-trigger__icon" aria-hidden="true">🏆</span>
-                <span class="case-trigger__copy"><span class="case-trigger__category">TREINAMENTOS E INFORMAÇÃO SHE</span><strong>SHECard</strong><small>Democratizou o acesso aos treinamentos através de QR Codes, automações e atualização em nuvem.</small><span class="case-trigger__benefit">Benefício · consulta individual pelo celular, integrada a dados e comunicação.</span><span class="case-trigger__award">🏆 FINALISTA NACIONAL · iniciativas corporativas da JDE Brasil</span></span>
+                <span class="case-trigger__copy"><span class="case-trigger__category">TREINAMENTOS E INFORMAÇÃO SHE</span><strong>SHECard</strong><small>Democratizou o acesso aos treinamentos através de QR Codes, automações e atualização em nuvem.</small><span class="case-trigger__shift"><span>Consulta só em PC específico</span><i aria-hidden="true">→</i><b>QR Code no celular</b></span><span class="case-trigger__benefit">Benefício · consulta individual pelo celular, integrada a dados e comunicação.</span><span class="case-trigger__award">🏆 FINALISTA NACIONAL · iniciativas corporativas da JDE Brasil</span></span>
                 <img class="case-trigger__image" src="assets/projects/shecard/Captura%20de%20tela%202026-10-16%20235703.png" alt="Tela do ecossistema SHECard" loading="lazy" decoding="async">
                 <span class="case-trigger__chevron" aria-hidden="true">⌄</span>
               </summary>
@@ -150,13 +182,14 @@
                 <section class="case-section case-section--highlight"><h4>8. Benefícios Gerados</h4><ul><li>Democratiza o acesso às informações de treinamento para operadores.</li><li>Permite consulta rápida e individual pelo celular, com QR Codes impressos nos cartões.</li><li>Reduz a dependência de computadores específicos e de consultas simples intermediadas pela equipe SHE.</li><li>Integra portal, base de dados, materiais, comunicação e automações em um único ecossistema.</li><li>Facilita alertas e atualização de informações por fluxos digitais conectados.</li></ul><p>O projeto foi finalista nacional entre iniciativas corporativas da JDE Brasil.</p></section>
                 <section class="case-section case-gallery-section"><h4>9. Galeria de Imagens</h4><div class="case-gallery" data-gallery="shecard" data-title="SHECard" data-description="Cartões com QR Codes individuais e ecossistema digital de gestão de treinamentos SHE."><noscript><div class="gallery-placeholder"><span>SHECard</span><small>Ative o JavaScript para carregar a galeria do projeto.</small></div></noscript></div></section>
               </div>
+              <a class="case-next" href="#laia"><span>Próximo projeto</span><strong>LAIA <i aria-hidden="true">→</i></strong></a>
               </div></div>
             </details>
 
-            <details class="case-study case-study--laia" id="laia" name="project-cases">
+            <details class="case-study case-study--laia" id="laia" name="project-cases" data-categories="she ambiental">
               <summary class="case-trigger">
                 <span class="case-trigger__icon" aria-hidden="true">🌱</span>
-                <span class="case-trigger__copy"><span class="case-trigger__category">GESTÃO AMBIENTAL</span><strong>LAIA</strong><small>Substituiu planilhas ambientais impressas por uma plataforma digital sempre atualizada.</small><span class="case-trigger__benefit">Benefício · consulta por QR Code e atualização centralizada.</span></span>
+                <span class="case-trigger__copy"><span class="case-trigger__category">GESTÃO AMBIENTAL</span><strong>LAIA</strong><small>Substituiu planilhas ambientais impressas por uma plataforma digital sempre atualizada.</small><span class="case-trigger__shift"><span>Planilhas impressas</span><i aria-hidden="true">→</i><b>Versão sempre atualizada</b></span><span class="case-trigger__benefit">Benefício · consulta por QR Code e atualização centralizada.</span></span>
                 <img class="case-trigger__image" src="assets/projects/laia/Captura%20de%20tela%202026-10-16%20235341.png" alt="Interface de consulta digital do LAIA" loading="lazy" decoding="async">
                 <span class="case-trigger__chevron" aria-hidden="true">⌄</span>
               </summary>
@@ -177,13 +210,14 @@
                 <section class="case-section case-section--highlight"><h4>8. Benefícios Gerados</h4><ul><li>Melhora a visualização e a navegação pelas informações ambientais.</li><li>Simplifica o acesso dos colaboradores por meio do QR Code de cada área.</li><li>Centraliza a atualização do conteúdo em uma base única.</li><li>Reduz a dependência de documentos físicos e a necessidade de reimpressão.</li><li>Mantém os códigos nas áreas estáveis enquanto o conteúdo é atualizado digitalmente.</li><li>Elimina a necessidade de alterar manualmente as páginas do site a cada atualização da planilha.</li></ul></section>
                 <section class="case-section case-gallery-section"><h4>9. Galeria de Imagens</h4><div class="case-gallery" data-gallery="laia" data-title="LAIA" data-description="Plataforma digital de consulta ao Levantamento de Aspectos e Impactos Ambientais."><noscript><div class="gallery-placeholder"><span>LAIA</span><small>Ative o JavaScript para carregar a galeria do projeto.</small></div></noscript></div></section>
               </div>
+              <a class="case-next" href="#ptw"><span>Próximo projeto</span><strong>Matriz PTW <i aria-hidden="true">→</i></strong></a>
               </div></div>
             </details>
 
-            <details class="case-study case-study--ptw" id="ptw" name="project-cases">
+            <details class="case-study case-study--ptw" id="ptw" name="project-cases" data-categories="she">
               <summary class="case-trigger">
                 <span class="case-trigger__icon" aria-hidden="true">📋</span>
-                <span class="case-trigger__copy"><span class="case-trigger__category">PERMISSÕES DE TRABALHO</span><strong>Matriz PTW</strong><small>Transformou quadros físicos em uma consulta digital centralizada e atualizada automaticamente.</small><span class="case-trigger__benefit">Benefício · acesso móvel a responsáveis e habilitações vigentes.</span></span>
+                <span class="case-trigger__copy"><span class="case-trigger__category">PERMISSÕES DE TRABALHO</span><strong>Matriz PTW</strong><small>Transformou quadros físicos em uma consulta digital centralizada e atualizada automaticamente.</small><span class="case-trigger__shift"><span>Quadros físicos</span><i aria-hidden="true">→</i><b>Portal com QR permanente</b></span><span class="case-trigger__benefit">Benefício · acesso móvel a responsáveis e habilitações vigentes.</span></span>
                 <img class="case-trigger__image" src="assets/projects/ptw/Captura%20de%20tela%202026-10-16%20235533.png" alt="Tela de consulta da Matriz PTW" loading="lazy" decoding="async">
                 <span class="case-trigger__chevron" aria-hidden="true">⌄</span>
               </summary>
@@ -204,13 +238,14 @@
                 <section class="case-section case-section--highlight"><h4>8. Benefícios Gerados</h4><ul><li>Consulta prática de solicitantes, responsáveis de área, supervisores habilitados e status das autorizações.</li><li>Acesso às informações sem depender dos quadros físicos.</li><li>Atualização centralizada sem reimprimir ou substituir documentos.</li><li>QR Code permanente, mesmo após novas publicações.</li><li>Experiência de consulta mais adequada à rotina dos usuários operacionais.</li></ul></section>
                 <section class="case-section case-gallery-section"><h4>9. Galeria de Imagens</h4><div class="case-gallery" data-gallery="ptw" data-title="MATRIZ PTW" data-description="Digitalização e acesso organizado às informações de Permissão de Trabalho."><noscript><div class="gallery-placeholder"><span>MATRIZ PTW</span><small>Ative o JavaScript para carregar a galeria do projeto.</small></div></noscript></div></section>
               </div>
+              <a class="case-next" href="#programa-ideias"><span>Próximo projeto</span><strong>Programa de Ideias <i aria-hidden="true">→</i></strong></a>
               </div></div>
             </details>
 
-            <details class="case-study case-study--ideas" id="programa-ideias" name="project-cases">
+            <details class="case-study case-study--ideas" id="programa-ideias" name="project-cases" data-categories="inovacao">
               <summary class="case-trigger">
                 <span class="case-trigger__icon" aria-hidden="true">💡</span>
-                <span class="case-trigger__copy"><span class="case-trigger__category">INOVAÇÃO E ENGAJAMENTO</span><strong>Programa de Ideias</strong><small>Aumentou a visibilidade e o acompanhamento das iniciativas de inovação da unidade.</small><span class="case-trigger__benefit">Benefício · transparência e consulta intuitiva das contribuições.</span></span>
+                <span class="case-trigger__copy"><span class="case-trigger__category">INOVAÇÃO E ENGAJAMENTO</span><strong>Programa de Ideias</strong><small>Aumentou a visibilidade e o acompanhamento das iniciativas de inovação da unidade.</small><span class="case-trigger__shift"><span>Registros dispersos</span><i aria-hidden="true">→</i><b>Visão clara e transparente</b></span><span class="case-trigger__benefit">Benefício · transparência e consulta intuitiva das contribuições.</span></span>
                 <img class="case-trigger__image" src="assets/projects/programa-ideias/Captura%20de%20tela%202026-10-16%20235451.png" alt="Painel do Programa de Ideias" loading="lazy" decoding="async">
                 <span class="case-trigger__chevron" aria-hidden="true">⌄</span>
               </summary>
@@ -231,6 +266,7 @@
                 <section class="case-section case-section--highlight"><h4>8. Benefícios Gerados</h4><ul><li>Simplifica a consulta às ideias submetidas.</li><li>Amplia a transparência das informações do programa.</li><li>Facilita o acompanhamento das contribuições, do andamento e dos resultados.</li><li>Melhora a experiência do usuário com acesso mais intuitivo aos dados.</li><li>Apresenta as iniciativas em uma visualização mais amigável para participantes e equipes.</li></ul></section>
                 <section class="case-section case-gallery-section"><h4>9. Galeria de Imagens</h4><div class="case-gallery" data-gallery="programa-ideias" data-title="PROGRAMA DE IDEIAS" data-description="Visualização digital das ideias submetidas e informações do programa."><noscript><div class="gallery-placeholder"><span>PROGRAMA DE IDEIAS</span><small>Ative o JavaScript para carregar a galeria do projeto.</small></div></noscript></div></section>
               </div>
+              <a class="case-next" href="#tecnologias"><span>Continue explorando</span><strong>Ver tecnologias e trajetória <i aria-hidden="true">→</i></strong></a>
               </div></div>
             </details>
           </div>
@@ -283,6 +319,7 @@
             <p>Tenho interesse em transformação digital, engenharia, automação de processos, inovação e melhoria contínua.</p>
             <div class="contact-details">
               <a href="mailto:jhonnathannira@gmail.com">jhonnathannira@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="jhonnathannira@gmail.com">Copiar e-mail</button>
               <a href="https://wa.me/5511967006928" target="_blank" rel="noopener noreferrer">+55 (11) 96700-6928</a>
             </div>
           </div>
@@ -308,5 +345,14 @@
         <a class="back-top" href="#inicio">VOLTAR AO TOPO <span aria-hidden="true">↑</span></a>
       </div>
     </footer>
+
+    <button class="to-top" id="to-top" type="button" aria-label="Voltar ao topo"><span aria-hidden="true">↑</span></button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de imagens" hidden>
+      <button class="lightbox__close" type="button" aria-label="Fechar">×</button>
+      <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Imagem anterior">‹</button>
+      <figure class="lightbox__figure"><img alt="" /><figcaption></figcaption></figure>
+      <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Próxima imagem">›</button>
+    </div>
   </body>
 </html>
