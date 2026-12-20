@@ -10,6 +10,7 @@ const projects = [
   "laia",
   "ptw",
   "programa-ideias",
+  "engcivil",
 ];
 const imageExtensions = new Set([".avif", ".gif", ".jpeg", ".jpg", ".png", ".svg", ".webp"]);
 

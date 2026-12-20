@@ -15,5 +15,9 @@ window.PROJECT_GALLERIES = {
   ],
   "programa-ideias": [
     "assets/projects/programa-ideias/Captura%20de%20tela%202026-10-16%20235451.png"
+  ],
+  "engcivil": [
+    "assets/projects/engcivil/engcivil-biblioteca.png",
+    "assets/projects/engcivil/engcivil-card.png"
   ]
 };
