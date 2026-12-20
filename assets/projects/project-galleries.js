@@ -17,6 +17,10 @@ window.PROJECT_GALLERIES = {
     "assets/projects/programa-ideias/Captura%20de%20tela%202026-10-16%20235451.png"
   ],
   "engcivil": [
+    "assets/projects/engcivil/engcivil-1-inicio.png",
+    "assets/projects/engcivil/engcivil-2-normas.png",
+    "assets/projects/engcivil/engcivil-3-busca.png",
+    "assets/projects/engcivil/engcivil-4-orcamento.png",
     "assets/projects/engcivil/engcivil-biblioteca.png",
     "assets/projects/engcivil/engcivil-card.png"
   ]
