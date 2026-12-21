@@ -5,16 +5,17 @@ window.PROJECT_GALLERIES = {
     "assets/projects/orion/WhatsApp%20Image%202026-10-23%20at%2008.59.57.jpeg"
   ],
   "shecard": [
-    "assets/projects/shecard/Captura%20de%20tela%202026-10-16%20235703.png"
+    "assets/projects/shecard/shecard-1-portal.png"
   ],
   "laia": [
-    "assets/projects/laia/Captura%20de%20tela%202026-10-16%20235341.png"
+    "assets/projects/laia/laia-1-consulta.png"
   ],
   "ptw": [
-    "assets/projects/ptw/Captura%20de%20tela%202026-10-16%20235533.png"
+    "assets/projects/ptw/ptw-1-central.png"
   ],
   "programa-ideias": [
-    "assets/projects/programa-ideias/Captura%20de%20tela%202026-10-16%20235451.png"
+    "assets/projects/programa-ideias/programa-ideias-1-inicio.png",
+    "assets/projects/programa-ideias/programa-ideias-2-caminho-de-uma-ideia.png"
   ],
   "engcivil": [
     "assets/projects/engcivil/engcivil-1-inicio.png",
