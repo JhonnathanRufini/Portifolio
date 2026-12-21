@@ -27,6 +27,12 @@ window.PROJECT_GALLERIES = {
     "assets/projects/programa-ideias/programa-ideias-2-caminho-de-uma-ideia.png",
     "assets/projects/programa-ideias/programa-ideias-3-colaboradores.png"
   ],
+  "inspecao-ferramentas": [
+    "assets/projects/inspecao-ferramentas/inspecao-ferramentas-1-nova-inspecao.png",
+    "assets/projects/inspecao-ferramentas/inspecao-ferramentas-2-guia-de-ferramentas.png",
+    "assets/projects/inspecao-ferramentas/inspecao-ferramentas-3-checklist-por-tipo.png",
+    "assets/projects/inspecao-ferramentas/inspecao-ferramentas-4-historico.png"
+  ],
   "engcivil": [
     "assets/projects/engcivil/engcivil-1-inicio.png",
     "assets/projects/engcivil/engcivil-2-normas.png",
